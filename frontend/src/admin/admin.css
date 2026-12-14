@@ -1,0 +1,38 @@
+.admin-loading { padding: 40px; }
+.login { min-height: 100vh; display: grid; place-items: center; background: var(--navy); padding: 20px; }
+.login form { background: var(--ivory); padding: 32px; width: min(400px, 100%); display: grid; gap: 14px; }
+.login h1 { font-size: 1.7rem; }
+.admin { display: grid; grid-template-columns: 230px minmax(0, 1fr); min-height: 100vh; }
+.admin aside { background: var(--navy); color: var(--ivory); padding: 24px 16px; display: flex; flex-direction: column; gap: 14px; }
+.admin aside nav { display: grid; gap: 2px; }
+.admin aside a { text-decoration: none; padding: .4rem .6rem; }
+.admin aside a[aria-current] { background: var(--copper-ink); }
+.admin aside button { background: none; border: 1px solid var(--ivory); color: var(--ivory); padding: .4rem; }
+.admin > main { padding: clamp(18px, 3vw, 40px); }
+.admin h1 { font-size: 1.8rem; margin-bottom: 1rem; }
+.admin h2 { font-size: 1.15rem; margin: 1.5rem 0 .6rem; }
+.admin .head, .admin .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+.admin .row { justify-content: flex-start; }
+.admin label, .login label { display: grid; gap: 4px; font-weight: 600; }
+.admin input:not([type="checkbox"]), .admin textarea, .admin select, .login input { background: var(--white); border: 1px solid var(--slate); padding: .55rem .7rem; font-weight: 400; max-width: 100%; }
+.admin label.check { display: flex; gap: 8px; }
+.editor { display: grid; gap: 14px; max-width: 760px; }
+.search { width: min(340px, 100%); margin: 8px 0 14px; }
+.table { overflow-x: auto; }
+.admin table { width: 100%; border-collapse: collapse; background: var(--white); }
+.admin th, .admin td { text-align: left; padding: .65rem .8rem; border-bottom: 1px solid var(--line); }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; }
+.stats div { background: var(--white); border-top: 3px solid var(--copper); padding: 18px; }
+.stats strong { display: block; font: 650 2.2rem var(--display); }
+.enquiry { background: var(--white); border: 1px solid var(--line); padding: 18px; margin-bottom: 14px; overflow-wrap: anywhere; }
+.enquiry h2 { margin-top: 0; }
+.enquiry .message { white-space: pre-wrap; margin: .8rem 0; }
+.danger { background: none; border: 0; color: #8d2b1f; text-decoration: underline; }
+.image-field { display: grid; gap: 8px; }
+.image-field img { max-width: 220px; }
+.media { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 14px; margin-top: 16px; }
+.media figcaption { font-size: .85rem; overflow-wrap: anywhere; user-select: all; }
+@media (max-width: 760px) {
+  .admin { grid-template-columns: minmax(0, 1fr); align-content: start; }
+  .admin aside nav { display: flex; overflow-x: auto; white-space: nowrap; }
+}

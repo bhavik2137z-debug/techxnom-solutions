@@ -1,0 +1,20 @@
+# Node dependencies
+node_modules/
+frontend/node_modules/
+
+# Build files
+frontend/dist/
+frontend/dist-ssr/
+
+# PHP dependencies
+backend/vendor/
+
+# Private credentials
+.env
+.env.*
+backend/.env
+backend/.env.*
+
+# IDE
+.vscode/
+.idea/
